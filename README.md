@@ -15,6 +15,12 @@
 
 ---
 
+> ![Estudo](https://img.shields.io/badge/📚-Projeto%20de%20Estudo-8957e5?style=for-the-badge)
+>
+> Desafio de lógica de programação da DIO. Não é um produto em produção: o objetivo é registrar o aprendizado.
+
+---
+
 ## 📌 Sobre o Projeto
 
 Este projeto consiste em uma calculadora lógica que determina o nível de um jogador de partidas rankeadas. O objetivo foi aplicar conceitos fundamentais de programação para resolver um problema de classificação baseado em saldo de vitórias.
@@ -73,27 +79,15 @@ O projeto utiliza uma estrutura simples e eficiente:
 
 ---
 
-## 👨‍💻 Desenvolvedor
-
 <div align="center">
 
-<img src="https://github.com/RDEsley.png" width="100" style="border-radius:50%" alt="Richard Esley"/>
+<a href="https://github.com/RDEsley"><img src="https://github.com/RDEsley.png?size=200" width="100" alt="Richard Oliveira"></a>
 
-💻 **Richard Esley**
+**Richard Oliveira**<br>
+Full Stack Developer · Fundador da [Fate Eight Tech](https://fateeight.com.br)
 
-*Desenvolvedor Full Stack | Criando soluções com código*
+[GitHub](https://github.com/RDEsley) · [LinkedIn](https://linkedin.com/in/richardesley) · [Portfólio](https://richardesley.dev)
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-25D366?style=for-the-badge&logo=vercel&logoColor=white)](https://richardesley-dev.vercel.app/)
-[![Web Currículo](https://img.shields.io/badge/Currículo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://curriculo-richard-oliveira.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RDEsley)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/richardesley/)
-
-</div>
-
----
-
-<div align="center">
-
-⭐ **Se este desafio te inspirou, deixe uma estrela!** ⭐
+<sub>Feito em Brasília, DF</sub>
 
 </div>
